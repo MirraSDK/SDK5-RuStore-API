@@ -62,4 +62,4 @@ MirraSDK.Payments.RestorePurchases((restoreData) => {
 
 Optional modules are set in the Toolkit: `RuStorePlatformInteractions > UpdateMode` (`Disabled`, `Flexible`, `Immediate`, `Silent`) and `RuStoreFlags > AppId`.
 
-Detailed setup, behaviour and troubleshooting - see [RuStore](https://mirrasdk.github.io/Documentation/en/unity/mirrasdk/rustore).
+Detailed setup, behaviour and troubleshooting - see [RuStore](https://mirragamesai.github.io/MirraGamesDocs/en/mirrasdk/platforms/rustore/).
